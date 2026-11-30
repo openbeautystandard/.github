@@ -26,4 +26,4 @@ the vocabulary and documentation, Apache 2.0 for the specification and code.
 
 ---
 
-An open industry initiative founded and maintained by [REVELLE](https://hellorevelle.com).
+An open industry initiative founded and maintained by [Revelle LLC](https://hellorevelle.com). © 2026 Revelle LLC.
